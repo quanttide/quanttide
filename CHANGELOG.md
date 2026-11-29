@@ -9,6 +9,7 @@
 ---
 
 ## [Unreleased]
+- `domains/quanttide-game` 补全资产仓：新增 `data/archive`、`data/history`、`data/brochure`、`data/roadmap`、`data/insight` 与 `docs/bylaw`、`docs/specification`、`docs/handbook`、`docs/tutorial`、`docs/essay`（均对应 quanttide-{资产}-of-game-development，仓库初始化）；data/ 十一类与 docs/ 六类资产齐备，领域 README 改为数据/文档/应用三表
 - `domains/quanttide-game` 新增子模块 `data/context`（quanttide-context-of-game-development，量潮游戏研发记忆）与 `data/journal`（quanttide-journal-of-game-development，量潮游戏研发日志）：仓库初始化，内容待补充
 - `domains/quanttide-game` 新增子模块 `data/report`（quanttide-report-of-game-development，量潮游戏研发报告）：仓库初始化，内容待补充
 - `defaults/quanttide-founder` → `domains/quanttide-game` 分拆：qtgame-love（恋爱游戏意图）与 qtgame-war（豫东战役战棋作战指令）两组内容迁出主体仓，落入 `quanttide-intention-of-game-development` 的 `qtgame-love/`、`qtgame-war/`；源仓 intention/roadmap 索引同步，各层指针更新，源侧不留副本
