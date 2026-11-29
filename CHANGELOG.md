@@ -9,6 +9,9 @@
 ---
 
 ## [Unreleased]
+- `qtcloud-game` 功能规划分拆：lite 只留结果侧（项目档案、看板显示、落地 1），过程侧（事实源、验收段、发布段、横切、落地 2/3）迁 `src/studio/doc/index.md`；双挂指针 bump
+- `qtcloud-game` 初始化 `src/provider`（Go 服务端骨架：`/health` + Dockerfile + 路由测试）与 `src/cli`（Rust 客户端：`--server`/`--json` + `health` 探活，与本地 provider 打通）；双挂指针 bump
+- `qtcloud-game` 初始化 `src/studio`（Flutter 工作台全平台骨架，analyze/test/build web 三绿）与 `src/site`（Vite + React 展示站，lint/test/build 三绿），附 `deploy-studio.yml` / `deploy-site.yml` 发布流水线（`studio/*`、`site/*` tag → OSS 桶 + CDN）；双挂指针 bump
 - `qtcloud-market`、`qtcloud-create` 许可证由 CC BY 4.0 改为 Apache 2.0（LICENSE 与 README 同步），三处挂载指针 bump
 - `qtcloud-game` 初始化 `src/lite` 只读展示站（qtclass 惯例：Vite + React + TS，标题页与测试，test/lint/build 三绿），附 `deploy-lite.yml` 发布流水线（`lite/*` tag → OSS 桶 + CDN）；双挂指针 bump
 - 新建应用 `qtcloud-game`（量潮游戏云——游戏研发与运营的管理平台，骨架 README/CHANGELOG/LICENSE，Apache 2.0）：双挂 `domains/quanttide-game` 的 `apps/` 与 `categories/quanttide-platform` 的 `apps/`，产品清单同步登记
