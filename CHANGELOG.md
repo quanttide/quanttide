@@ -9,6 +9,7 @@
 ---
 
 ## [Unreleased]
+- `qtcloud-game` 初始化 `src/lite` 只读展示站（qtclass 惯例：Vite + React + TS，标题页与测试，test/lint/build 三绿），附 `deploy-lite.yml` 发布流水线（`lite/*` tag → OSS 桶 + CDN）；双挂指针 bump
 - 新建应用 `qtcloud-game`（量潮游戏云——游戏研发与运营的管理平台，骨架 README/CHANGELOG/LICENSE，Apache 2.0）：双挂 `domains/quanttide-game` 的 `apps/` 与 `categories/quanttide-platform` 的 `apps/`，产品清单同步登记
 - `domains/quanttide-game` 新增子模块 `examples/quanttide-game-lab`（quanttide-game-lab，量潮游戏研发实验室：虚拟玩家智能体实验入口），README 补实验室表
 - `defaults/quanttide-founder` → `domains/quanttide-game` 归档分拆：`data/archive` 的游戏主线归档 32 份（`game/` 29、`context/game/` 2、`profile/game/` 1）迁出至 `quanttide-archive-of-game-development`，按资产类型重排为十二类；源侧不留副本，各层指针更新
