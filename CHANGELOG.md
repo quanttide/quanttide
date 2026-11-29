@@ -9,6 +9,7 @@
 ---
 
 ## [Unreleased]
+- `defaults/quanttide-founder` → `domains/quanttide-game` 分拆：qtgame-love（恋爱游戏意图）与 qtgame-war（豫东战役战棋作战指令）两组内容迁出主体仓，落入 `quanttide-intention-of-game-development` 的 `qtgame-love/`、`qtgame-war/`；源仓 intention/roadmap 索引同步，各层指针更新，源侧不留副本
 - `domains/quanttide-game` 新增子模块 `data/intention`（quanttide-intention-of-game-development，量潮游戏研发意图）：仓库初始化，内容待补充
 - `domains/quanttide-game` 的 `apps/qtgame-tycoon` 发布 **v0.1.1**：一套源码多平台发布（自己官网 `dist/`、小红书 `dist-xhs/` + zip、TapTap `dist-taptap/` 三目标构建），移除 4399 渠道文案，小红书容器适配合入；GitHub Release v0.1.1
 - `domains/quanttide-game` 新增子模块 `data/library`（quanttide-library-of-game-development，量潮游戏研发图书馆）：首收 `taptap/` 上架参考（H5 小游戏通道、上架流程、前置备案、物料规格、包体与 MCP 工具）与《TapTap 认证申请公函》模板
