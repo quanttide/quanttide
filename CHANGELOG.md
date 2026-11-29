@@ -9,6 +9,7 @@
 ---
 
 ## [Unreleased]
+- `qtcloud-market`、`qtcloud-create` 许可证由 CC BY 4.0 改为 Apache 2.0（LICENSE 与 README 同步），三处挂载指针 bump
 - `qtcloud-game` 初始化 `src/lite` 只读展示站（qtclass 惯例：Vite + React + TS，标题页与测试，test/lint/build 三绿），附 `deploy-lite.yml` 发布流水线（`lite/*` tag → OSS 桶 + CDN）；双挂指针 bump
 - 新建应用 `qtcloud-game`（量潮游戏云——游戏研发与运营的管理平台，骨架 README/CHANGELOG/LICENSE，Apache 2.0）：双挂 `domains/quanttide-game` 的 `apps/` 与 `categories/quanttide-platform` 的 `apps/`，产品清单同步登记
 - `domains/quanttide-game` 新增子模块 `examples/quanttide-game-lab`（quanttide-game-lab，量潮游戏研发实验室：虚拟玩家智能体实验入口），README 补实验室表
