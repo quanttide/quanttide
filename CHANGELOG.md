@@ -9,6 +9,7 @@
 ---
 
 ## [Unreleased]
+- `domains/quanttide-game` 新增子模块 `examples/quanttide-game-lab`（quanttide-game-lab，量潮游戏研发实验室：虚拟玩家智能体实验入口），README 补实验室表
 - `defaults/quanttide-founder` → `domains/quanttide-game` 归档分拆：`data/archive` 的游戏主线归档 32 份（`game/` 29、`context/game/` 2、`profile/game/` 1）迁出至 `quanttide-archive-of-game-development`，按资产类型重排为十二类；源侧不留副本，各层指针更新
 - `defaults/quanttide-founder` → `domains/quanttide-game` 日志分拆：`data/journal` 的 `game/` 分区 4 篇日志迁出至 `quanttide-journal-of-game-development`，按域/月重排（豫东战棋两篇入 `qtgame-war/`、研发反馈与奇迹暖暖构想两篇入 `default/`）；源侧不留副本，各层指针更新
 - `domains/quanttide-game` 补全资产仓：新增 `data/archive`、`data/history`、`data/brochure`、`data/roadmap`、`data/insight` 与 `docs/bylaw`、`docs/specification`、`docs/handbook`、`docs/tutorial`、`docs/essay`（均对应 quanttide-{资产}-of-game-development，仓库初始化）；data/ 十一类与 docs/ 六类资产齐备，领域 README 改为数据/文档/应用三表
