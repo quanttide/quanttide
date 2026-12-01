@@ -58,6 +58,7 @@
 | **提交代码** | [CONTRIBUTING.md](CONTRIBUTING.md) | 提交信息格式、提交流程 |
 | **更新子模块** | [CONTRIBUTING.md](CONTRIBUTING.md) | 子模块更新流程、最佳实践 |
 | **新增/初始化仓库** | [CONTRIBUTING.md](CONTRIBUTING.md) | 新仓初始化的样本、流程与禁止事项 |
+| **挂载子模块** | [CONTRIBUTING.md](CONTRIBUTING.md) | 挂载位置、仓名规律、有内容才挂、一仓多挂、挂载流程 |
 | **运行测试** | [README.md](README.md) | 构建命令、测试命令 |
 | **发布版本** | [CHANGELOG.md](CHANGELOG.md) | 版本记录格式、最新版本 |
 | **了解变更历史** | [CHANGELOG.md](CHANGELOG.md) | 历史变更记录 |

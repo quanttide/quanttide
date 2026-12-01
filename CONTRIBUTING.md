@@ -176,6 +176,18 @@ docs: 更新数据工程教程
 
 通常每个标准化单元都是一个领域轴和一个范畴轴：单元同时注册进所属领域仓与所属范畴仓。例如 `qtcloud-consult` 属于 consult 领域和 platform 范畴——分别挂 `domains/quanttide-consult` 的 `apps/` 与 `categories/quanttide-platform` 的 `apps/`（产品清单同步登记）。两处各自提交推送，父仓逐层 bump。
 
+### 子模块挂载规则
+
+**挂载位置**：子模块挂在它所属的轴根路径下，域仓内部固定五目录——`data/`（陈述性记忆资产）、`docs/`（程序性记忆资产）、`apps/`（可部署应用）、`packages/`（共享库）、`examples/`（实验室）。defaults / categories 仓同构。域仓自身只存骨架直录文件（README、AGENTS、CHANGELOG、LICENSE、.gitmodules），凡有独立仓、要独立演进的内容一律子模块。
+
+**仓名规律**：资产仓 `quanttide-<资产>-of-<域英文名>`（域英文名取 domains/ 清单第二列，如 `fiction-production`）；域仓名用短名（`quanttide-comic`，清单英文名列才是全称）；实验室 `quanttide-<域短名>-lab`；共享库 `quanttide-<域>-toolkit`；应用 `qtcloud-<域>` 或 `qt<域>`。同一仓的 submodule key、path、url 三者一致。
+
+**有内容才挂**：冷启动不预建空资产仓——先有内容，建仓随内容走；域的 data/、docs/ 下空目录不是待办清单。
+
+**一仓多挂**：同一仓可挂多处，路径名表语义。例：`quanttide-fiction-of-founder` 同时挂 founder 的 `assets/fiction`（创作土壤在创始人第二大脑）与 fiction 领域的 `assets/founder`（表所有者）。两处各自提交推送。
+
+**挂载流程**：① `git submodule add`（暂存与提交连成一条命令）② 父仓 README 目录表加行 + CHANGELOG 记 ③ 子模块推送后父仓 bump 指针并推送 ④ 根仓逐层 bump 至 0 ahead。跨仓移动先写后删（新仓推完才删源），见「移动纪律」。
+
 ### 禁止
 
 - **禁止自创骨架文件**：样本里没有的文件不加，样本里有的逐个抄全
