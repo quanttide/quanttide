@@ -9,6 +9,8 @@
 ---
 
 ## [Unreleased]
+
+- 新增领域第二大脑 quanttide-fiction（量潮网络文学），挂载 domains/quanttide-fiction
 - `domains/quanttide-game` 子模块指针 bump：quanttide-game-lab 移除 tycoon/war 实现与数据、`fixtures/` 迁 `tests/fixtures/`，专心 qtgame-love
 - `qtcloud-game` 功能规划分拆：lite 只留结果侧（项目档案、看板显示、落地 1），过程侧（事实源、验收段、发布段、横切、落地 2/3）迁 `src/studio/doc/index.md`；双挂指针 bump
 - `qtcloud-game` 初始化 `src/provider`（Go 服务端骨架：`/health` + Dockerfile + 路由测试）与 `src/cli`（Rust 客户端：`--server`/`--json` + `health` 探活，与本地 provider 打通）；双挂指针 bump
