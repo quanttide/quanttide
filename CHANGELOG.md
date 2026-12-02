@@ -10,6 +10,7 @@
 
 ## [Unreleased]
 
+- 漫画分格迁仓：`quanttide-create` 的 `data/profile/panels` 迁入 quanttide-comic-of-founder，仓内按 作品 > 章节 > 格子 整理（`职场言情/1_咖啡厅重逢`、`2_雨夜未眠` 各四格，格子按格序重编号 `1.png` 起）；`qtcloud-create` lite 事实源改指新路径，`qtgame-love` 移除来源引用；`domains/quanttide-create`、`domains/quanttide-game`、`domains/quanttide-comic`、`defaults/quanttide-founder` 四指针 bump
 - 新增创始人漫画作品仓 quanttide-comic-of-founder（骨架：README、AGENTS、CHANGELOG、TODO、myst.yml、Pages 发布流线），一仓多挂：domains/quanttide-comic 的 assets/founder 与 defaults/quanttide-founder 的 assets/comic，双挂指针 bump
 - `domains/quanttide-org` 子模块指针 bump：原 qtorg 站点（`org.quanttide.com`）整体迁入 `apps/qtcloud-org` 的 lite——页面/组件/数据全量承接并发布 `lite/v0.1.0`（`lite.org.cloud.quanttide.com`）；`org.quanttide.com` 的 OSS 桶/CDN/DNS 已销毁、`apps/qtorg` 子模块卸载并归档仓库
 
