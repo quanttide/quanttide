@@ -10,6 +10,8 @@
 
 ## [Unreleased]
 
+- 新增 `apps/qtweb`（量潮开源社区）：quanttide.com 门户仓，呈现创始人、公司、联盟、实训基地等主体结构；qttech 部署同日迁 `tech.quanttide.com`（新桶 qttech-site + CDN 域名 + 静态托管，两站终点均已验证）
+
 - `domains/quanttide-war`、`domains/quanttide-game` 子模块指针 bump：qtgame-war 推翻 Flutter 引擎与实验原型，改以孟良崮单文件 HTML 为基底并上站 war.game.quanttide.com；后续合入实验室定稿版（四支编制、两翼防线、炮火急袭）并拆除常驻教学层，context 草稿副本同步删除
 - `domains/quanttide-agent` 子模块指针 bump：`data/profile` 的 zed 镜像新增 591ll（星枢无极，OpenAI-compatible）provider 共 24 模型，主力模型随本机同步为 zai GLM 5.3 Flash（API key 只存 OS keychain，不入库）
 - 新增领域第二大脑 quanttide-fiction（量潮网络文学），挂载 domains/quanttide-fiction

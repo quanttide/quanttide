@@ -231,3 +231,6 @@
 [submodule "domains/quanttide-fiction"]
 	path = domains/quanttide-fiction
 	url = https://github.com/quanttide/quanttide-fiction.git
+[submodule "apps/qtweb"]
+	path = apps/qtweb
+	url = https://github.com/quanttide/qtweb.git
