@@ -10,6 +10,7 @@
 
 ## [Unreleased]
 
+- `domains/quanttide-agent` 子模块指针 bump：`data/profile` 的 zed 镜像新增 591ll（星枢无极，OpenAI-compatible）provider 共 24 模型，主力模型随本机同步为 zai GLM 5.3 Flash（API key 只存 OS keychain，不入库）
 - 新增领域第二大脑 quanttide-fiction（量潮网络文学），挂载 domains/quanttide-fiction
 - `domains/quanttide-game` 子模块指针 bump：quanttide-game-lab 移除 tycoon/war 实现与数据、`fixtures/` 迁 `tests/fixtures/`，专心 qtgame-love
 - `qtcloud-game` 功能规划分拆：lite 只留结果侧（项目档案、看板显示、落地 1），过程侧（事实源、验收段、发布段、横切、落地 2/3）迁 `src/studio/doc/index.md`；双挂指针 bump
