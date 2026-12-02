@@ -10,6 +10,7 @@
 
 ## [Unreleased]
 
+- 新增创始人漫画作品仓 quanttide-comic-of-founder（骨架：README、AGENTS、CHANGELOG、TODO、myst.yml、Pages 发布流线），一仓多挂：domains/quanttide-comic 的 assets/founder 与 defaults/quanttide-founder 的 assets/comic，双挂指针 bump
 - `domains/quanttide-org` 子模块指针 bump：原 qtorg 站点（`org.quanttide.com`）整体迁入 `apps/qtcloud-org` 的 lite——页面/组件/数据全量承接并发布 `lite/v0.1.0`（`lite.org.cloud.quanttide.com`）；`org.quanttide.com` 的 OSS 桶/CDN/DNS 已销毁、`apps/qtorg` 子模块卸载并归档仓库
 
 - 新增 `apps/qtweb`（量潮开源社区）：quanttide.com 门户仓，呈现创始人、公司、联盟、实训基地等主体结构；qttech 部署同日迁 `tech.quanttide.com`（新桶 qttech-site + CDN 域名 + 静态托管，两站终点均已验证）
