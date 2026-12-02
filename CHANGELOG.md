@@ -10,6 +10,8 @@
 
 ## [Unreleased]
 
+- `domains/quanttide-org` 子模块指针 bump：原 qtorg 站点（`org.quanttide.com`）整体迁入 `apps/qtcloud-org` 的 lite——页面/组件/数据全量承接并发布 `lite/v0.1.0`（`lite.org.cloud.quanttide.com`）；`org.quanttide.com` 的 OSS 桶/CDN/DNS 已销毁、`apps/qtorg` 子模块卸载并归档仓库
+
 - 新增 `apps/qtweb`（量潮开源社区）：quanttide.com 门户仓，呈现创始人、公司、联盟、实训基地等主体结构；qttech 部署同日迁 `tech.quanttide.com`（新桶 qttech-site + CDN 域名 + 静态托管，两站终点均已验证）
 
 - `domains/quanttide-war`、`domains/quanttide-game` 子模块指针 bump：qtgame-war 推翻 Flutter 引擎与实验原型，改以孟良崮单文件 HTML 为基底并上站 war.game.quanttide.com；后续合入实验室定稿版（四支编制、两翼防线、炮火急袭）并拆除常驻教学层，context 草稿副本同步删除
