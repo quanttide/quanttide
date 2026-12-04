@@ -35,8 +35,6 @@
 
 ```
 quanttide/
-├── apps/                        # 应用（站点与应用仓）
-│   └── qtweb/                   # 量潮开源社区（quanttide.com 门户）
 ├── adapters/                    # 适配轴：领域→应用的转换层
 │   ├── quanttide-feishu/        # 飞书适配
 │   ├── quanttide-github/        # GitHub 适配
