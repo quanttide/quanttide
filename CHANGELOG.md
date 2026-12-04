@@ -10,6 +10,8 @@
 
 ## [Unreleased]
 
+- `apps/qtweb` 迁至 quanttide-tech `apps/`：quanttide.com 门户归组织档案管理
+
 - 新增影视制作档案仓 quanttide-profile-of-drama-production（挂 domains/quanttide-drama 的 data/profile）：`plays/`、`scripts/`、`images/`、`shots/` 四组自 quanttide-create 的 data/profile 移入，`images/` 更名 `concepts/`（对齐分镜脚本「概念图」叫法）；quanttide-create 与 quanttide-drama 双指针 bump
 - 新增创始人短剧作品仓 quanttide-drama-of-founder（骨架同 comic-of-founder 体例：README、AGENTS、CHANGELOG、TODO、myst.yml、Pages 发布流线），一仓多挂：domains/quanttide-drama 的 assets/founder 与 defaults/quanttide-founder 的 assets/drama，双挂指针 bump
 - 漫画分格迁仓：`quanttide-create` 的 `data/profile/panels` 迁入 quanttide-comic-of-founder，仓内按 作品 > 章节 > 格子 整理（`职场言情/1_咖啡厅重逢`、`2_雨夜未眠` 各四格，格子按格序重编号 `1.png` 起）；`qtcloud-create` lite 事实源改指新路径，`qtgame-love` 移除来源引用；`domains/quanttide-create`、`domains/quanttide-game`、`domains/quanttide-comic`、`defaults/quanttide-founder` 四指针 bump
