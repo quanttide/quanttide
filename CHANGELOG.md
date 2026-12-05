@@ -10,6 +10,8 @@
 
 ## [Unreleased]
 
+- 新建 quanttide-library-of-drama-production 挂 `domains/quanttide-drama` 的 `data/library`：录入秘塔「全民开机」产品调研（C 端初稿工具，含对 B 端 qtcloud-drama studio 的参考边界）；drama 指针 bump
+
 - 网络文学签约材料：`domains/quanttide-fiction` 的 `data/profile` 内容迁入 `default/`，新增 `urban-romance/`（`frontpage.md` 封面首页文案、`jinjiang.md` 签约申请表单字段）；新建 quanttide-library-of-fiction-production 挂 `domains/quanttide-fiction` 的 `data/library`，晋江签约申请规则总结落 `jingjiang/`（自 `domains/quanttide-write` 的 `data/library` 迁出）；fiction、write 双指针 bump
 
 - `apps/qtweb` 迁至 quanttide-tech `apps/`：quanttide.com 门户归组织档案管理
