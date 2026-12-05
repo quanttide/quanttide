@@ -10,6 +10,8 @@
 
 ## [Unreleased]
 
+- 网络文学签约材料：`domains/quanttide-fiction` 的 `data/profile` 内容迁入 `default/`，新增 `urban-romance/`（`frontpage.md` 封面首页文案、`jinjiang.md` 签约申请表单字段）；`domains/quanttide-write` 的 `data/library` 新增 `jingjiang/` 晋江签约申请规则总结；双指针 bump
+
 - `apps/qtweb` 迁至 quanttide-tech `apps/`：quanttide.com 门户归组织档案管理
 
 - 新增影视制作档案仓 quanttide-profile-of-drama-production（挂 domains/quanttide-drama 的 data/profile）：`plays/`、`scripts/`、`images/`、`shots/` 四组自 quanttide-create 的 data/profile 移入，`images/` 更名 `concepts/`（对齐分镜脚本「概念图」叫法）；quanttide-create 与 quanttide-drama 双指针 bump
