@@ -10,7 +10,7 @@
 
 ## [Unreleased]
 
-- 新建应用 `qtgame-onet`（量潮连连看：8×6 盘面，两块同图两折以内连着就消，`src/index.html` 单文件零依赖）：挂 `domains/quanttide-game` 的 `apps/`，game 指针 bump；发布链路指向 `onet.game.quanttide.com`（桶与域名待配置）
+- 新建应用 `qtgame-onet`（量潮连连看：8×6 盘面，两块同图两折以内连着就消，`src/index.html` 单文件零依赖）：挂 `domains/quanttide-game` 的 `apps/`，game 指针 bump；已上线 `onet.game.quanttide.com`（OSS 桶 `qtgame-onet-site` + CDN 私有回源），证书续期脚本补绑该子域
 
 - 商务站下线：删除 CDN 域名 `business.quanttide.com`（含 DNS CNAME）与 OSS 桶 `qtbusiness-site`，撤掉 `qtcloud-business` 与 `qtbusiness` 指向该域名/桶的 `deploy-site` 流水线，组织主页移除「量潮商务中心」链接，`qtcloud-asset` 契约桶登记 34 → 33；`apps/qtbusiness` 从 `domains/quanttide-pay` 摘除（仓库已移交 quanttide-archive/qtbusiness 归档）；站点存储桶下线判定写入 `domains/quanttide-infra/docs/gallery`
 
