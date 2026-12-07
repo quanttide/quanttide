@@ -10,6 +10,8 @@
 
 ## [Unreleased]
 
+- 商务站下线：删除 CDN 域名 `business.quanttide.com`（含 DNS CNAME）与 OSS 桶 `qtbusiness-site`，撤掉 `qtcloud-business` 与 `qtbusiness` 指向该域名/桶的 `deploy-site` 流水线，组织主页移除「量潮商务中心」链接，`qtcloud-asset` 契约桶登记 34 → 33；`apps/qtbusiness` 从 `domains/quanttide-pay` 摘除（仓库已移交 quanttide-archive/qtbusiness 归档）；站点存储桶下线判定写入 `domains/quanttide-infra/docs/gallery`
+
 - 新建应用 `qtcloud-drama`（量潮影视云——AI 短剧制作与运营的管理平台，骨架 README/CHANGELOG/LICENSE，Apache 2.0）：双挂 `domains/quanttide-drama` 的 `apps/` 与 `categories/quanttide-platform` 的 `apps/`，产品清单登记；首个 alpha 方向定为前期制作单（剧本拆场次与镜头、四态推进、导出镜头表）
 
 - 新建 quanttide-library-of-drama-production 挂 `domains/quanttide-drama` 的 `data/library`：录入秘塔「全民开机」产品调研（C 端初稿工具，含对 B 端 qtcloud-drama studio 的参考边界）；drama 指针 bump
