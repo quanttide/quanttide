@@ -10,6 +10,8 @@
 
 ## [Unreleased]
 
+- `domains/quanttide-game` 2048 分离独立仓：`apps/qtgame-merge` 的整局 2048 迁为新仓 `qtgame-2048`（双挂 `categories/quanttide-platform`），站点迁至 `2048.game.quanttide.com`（CDN 新接入、DNS CNAME、`*.game.quanttide.com` 证书入续期重绑清单），`qtgame-merge` 退为合并类游戏合集仓，`merge.game.quanttide.com` 指向同一站点继续可用；`qtcloud-game` 的 `games.json` 同步 repo 与站点字段
+
 - `domains/quanttide-auth` 账号治理落地：线上清 13 条测试残留账号（16 → 3）、CEO办公室三人按「拼音用户名 + 随机密码」建号（`linliting`/`luoxiyun`/`mengjinman`，邮箱作登录凭证）并逐人飞书邮件发送账号密码、群内提醒查收验证，四人全部设为管理员；密码与邮箱口径写入 `domains/quanttide-auth` CHANGELOG
 
 - `domains/quanttide-auth` `apps/qtcloud-auth` provider 运维端点系列（`provider/v0.1.0-beta.1` ~ `beta.3`）：`GET /admin/users` 列全量账号（剔除口令散列）、`PUT /admin/users/{login}/username`、`PUT /admin/users/{login}/email`、`PUT .../role`、`DELETE /admin/users/{login}`；运维接口不进网关，走 FC 直连 + `X-Admin-Token` 保持公网攻击面最小，`X-Admin-Token` 与 `admin` 口令取自 `quanttide-terraform-state`
