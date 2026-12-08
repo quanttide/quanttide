@@ -10,6 +10,14 @@
 
 ## [Unreleased]
 
+- `domains/quanttide-auth` 账号治理落地：线上清 13 条测试残留账号（16 → 3）、CEO办公室三人按「拼音用户名 + 随机密码」建号（`linliting`/`luoxiyun`/`mengjinman`，邮箱作登录凭证）并逐人飞书邮件发送账号密码、群内提醒查收验证，四人全部设为管理员；密码与邮箱口径写入 `domains/quanttide-auth` CHANGELOG
+
+- `domains/quanttide-auth` `apps/qtcloud-auth` provider 运维端点系列（`provider/v0.1.0-beta.1` ~ `beta.3`）：`GET /admin/users` 列全量账号（剔除口令散列）、`PUT /admin/users/{login}/username`、`PUT /admin/users/{login}/email`、`PUT .../role`、`DELETE /admin/users/{login}`；运维接口不进网关，走 FC 直连 + `X-Admin-Token` 保持公网攻击面最小，`X-Admin-Token` 与 `admin` 口令取自 `quanttide-terraform-state`
+
+- `domains/quanttide-auth` 站点上站：`src/lite` 改写为 React + Vite + TypeScript 并上 `lite.auth.cloud.quanttide.com`（`lite/v0.1.0-alpha.1`，`deploy-lite.yml` + `lite.tf`：私有 OSS + CDN 私有回源 + 强制 HTTPS + acme.sh DNS-01 单域名证书），随后修复登录遇网关 5xx（RDS 冷启动）直接失败的问题为唤醒自动重试（`lite/v0.1.0-alpha.2`）；`src/studio` 管理后台（Flutter）上 `studio.auth.cloud.quanttide.com`（`studio/v0.1.0-alpha.3`：系统账号页 + 冷启动唤醒重试）
+
+- `domains/quanttide-auth` `apps/qtaccount` 移交 quanttide-archive 归档下线：仓库归档、域名 `qtaccount.*` 的 DNS 记录与 CDN 域名删除、OSS 存储桶删除，`quanttide-pay`/`quanttide-platform`/根仓的挂载与链接一并移除；platform 第二挂载点改指 React 版 `apps/qtcloud-auth`
+
 - `qtgame-onet` **v0.1.0**（tag 触发发布）：官网 onet.game.quanttide.com 上线；TapTap 提审 `V-20261208`（App `1140579`，量潮连连看），资质三件（AI 声明、适龄 12、不处理个人信息）已提；game 指针 bump
 
 - 新建应用 `qtgame-onet`（量潮连连看：8×6 盘面，两块同图两折以内连着就消，`src/index.html` 单文件零依赖）：挂 `domains/quanttide-game` 的 `apps/`，game 指针 bump；已上线 `onet.game.quanttide.com`（OSS 桶 `qtgame-onet-site` + CDN 私有回源），证书续期脚本补绑该子域
