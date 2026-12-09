@@ -10,6 +10,8 @@
 
 ## [Unreleased]
 
+- `domains/quanttide-course` lite `v0.1.0-rc.3` 上线课程云：AI写作课示例改现代夜市摆摊 × 落难女总裁（课时1、2 共用示例、自由组合移到课时3）；`lite.course.cloud.quanttide.com` 课件已刷新。发布阻塞一并修掉：组织级 `ALIYUN_ACCESS_KEY` 失效导致 Terraform `InvalidAccessKeyId`，在 qtcloud-course 仓级补设了有效密钥
+
 - `domains/quanttide-course` AI写作课示例改为现代夜市摆摊 × 落难女总裁：课时1、2 共用同一示例（同一套骨架换壳后叙事逻辑一致），自由组合两个元素移到课时3（与约束卡同时生效）
 
 - `domains/quanttide-game` 2048 分离独立仓：`apps/qtgame-merge` 的整局 2048 迁为新仓 `qtgame-2048`（双挂 `categories/quanttide-platform`），站点迁至 `2048.game.quanttide.com`（CDN 新接入、DNS CNAME、`*.game.quanttide.com` 证书入续期重绑清单），`qtgame-merge` 退为合并类游戏合集仓，`merge.game.quanttide.com` 指向同一站点继续可用；`qtcloud-game` 的 `games.json` 同步 repo 与站点字段
