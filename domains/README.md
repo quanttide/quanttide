@@ -36,7 +36,7 @@ domains/
 ├── quanttide-infra/       # 基础设施
 ├── quanttide-investor/    # 投资者关系
 ├── quanttide-knowl/       # 知识工程
-├── quanttide-language/    # 语用工程
+├── quanttide-read/        # 语用工程（阅读云）
 ├── quanttide-learn/       # 学习管理
 ├── quanttide-legal/       # 法务管理
 ├── quanttide-media/       # 新媒体运营
@@ -98,7 +98,7 @@ domains/
 | 议事管理 | deliberation-management | `delib` | 会议、决议与集体决策过程管理。 |
 | 行政管理 | administration-management | `admin` | 日常行政事务、资产管理。 |
 | 沟通管理 | communication-management | `comm` | 组织内外部沟通的标准化管理。 |
-| 语用工程 | pragmatic-engineering | `language` | 语言在实际使用情境中的意义与效果。 |
+| 语用工程 | pragmatic-engineering | `read` | 语言在实际使用情境中的意义与效果。 |
 | **职能与人力** |
 | 人力资源 | human-resources | `hr` | 组织架构、招聘、绩效管理。 |
 | 健康管理 | health-management | `health` | 身心健康平衡管理，面向个人、家庭与企业。 |
