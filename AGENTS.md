@@ -99,11 +99,13 @@ qtcloud-knowl audit
 
 ## SKILL 快速索引
 
+> devops 系列已迁至 `domains/quanttide-devops/apps/qtcloud-devops/assets/skills/`，前缀 `qtcloud-devops`（与 CLI 关联的静态资源）。
+
 | Skill | 用途 | 约束 |
 |-------|------|------|
-| devops-commit | 规范提交 | 先 `git status` 再 `git diff`，确认无误后提交 |
-| devops-release | 基于 `qtcloud-devops release` 发布 | 必须逐行执行，跳过预检查则禁止发布 |
-| devops-review | 流程审查 | — |
+| qtcloud-devops-commit | 规范提交 | 先 `git status` 再 `git diff`，确认无误后提交 |
+| qtcloud-devops-release | 基于 `qtcloud-devops release` 发布 | 必须逐行执行，跳过预检查则禁止发布 |
+| qtcloud-devops-review | 流程审查 | — |
 | docs-deploy | MyST 文档站构建与 GitHub Pages 部署 | — |
 | product-drd | 数据需求文档（DRD）编写 | 按 SKILL.md 风格规范编写 |
 | meta-align | 用元工程的元认知骨架判断任意领域 | 类名可本地化，**范畴不许在领域侧增删**，须回元工程层决策 |
