@@ -10,6 +10,7 @@
 
 ## [Unreleased]
 
+- `AGENTS.md` 补「必查文档清单」第 0 步：查子模块先按 cwd 定位领域仓、读其 `.gitmodules`；四根表里 `categories/` 改述为跨领域聚合层、不承载事实源（此前写作「文档站、教程、手册、规范等」，会让同名范畴先命中聚合容器）
 - 新建语用工程档案仓库 `quanttide-profile-of-pragmatic-engineering`：挂 `domains/quanttide-language` 的 `data/profile`，并在 `categories/quanttide-profile` 注册为 `domains/language`（README 目录树同步）
 - 语用工程档案首批内容：`qtclass-lite/`、`qtconsult-lite/`——两个 lite 站点的文案语用走查（经验与不足各逐句对照）
 

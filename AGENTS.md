@@ -41,6 +41,14 @@
 
 ## 必查文档清单
 
+### 第 0 步：查子模块先定位领域仓
+
+任何「查看/修改某个目录、某个仓」的请求，先按 cwd 定位当前领域仓，读它自己的 `.gitmodules`，再去看那个子模块。
+
+- 资产正本在 `domains/<域>/` 下：`docs/`、`data/`、`apps/`、`packages/`、`examples/`
+- `categories/` 是跨领域聚合层，不在里面承载事实源；`categories/quanttide-handbook` 与 `domains/<域>/docs/handbook` 是两层，同名不代同位置
+- 用户说「本领域的 X 仓库」「这个 X 仓」指的是域内 `-of-<域>` 子模块（如 `quanttide-specification-of-data-engineering`），不是 `categories/quanttide-specification`
+
 ### 首次进入项目时必读
 
 | 顺序 | 文档 | 查阅内容 |
@@ -165,7 +173,7 @@ AI 应在完成工作后主动提醒用户是否需要更新这些文档，而�
 |--------|------|------|
 | `domains/{name}` | 领域知识仓库，核心事实源，通常有独立的文档站 | `domains/quanttide-finance` |
 | `defaults/{name}` | 法人主体档案（公司、实训基地、联盟等） | `defaults/quanttide-tech` |
-| `categories/{name}` | 范畴仓库（文档站、教程、手册、规范等） | `categories/quanttide-handbook` |
+| `categories/{name}` | 范畴聚合层，跨领域收拢同类资产（手册、规范、教程、档案的聚合容器），不承载事实源 | `categories/quanttide-handbook` |
 | `adapters/{name}` | 适配仓库，领域→应用的转换层，不承载事实源 | `adapters/quanttide-feishu` |
 
 ### 元仓库（一分为三）
