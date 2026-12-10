@@ -11,6 +11,7 @@
 ## [Unreleased]
 
 - 新建语用工程档案仓库 `quanttide-profile-of-pragmatic-engineering`：挂 `domains/quanttide-language` 的 `data/profile`，并在 `categories/quanttide-profile` 注册为 `domains/language`（README 目录树同步）
+- 语用工程档案首批内容：`qtclass-lite/`、`qtconsult-lite/`——两个 lite 站点的文案语用走查（经验与不足各逐句对照）
 
 ## [1.4.0] - 2026-12-09
 
