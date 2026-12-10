@@ -10,6 +10,8 @@
 
 ## [Unreleased]
 
+- 新建语用工程档案仓库 `quanttide-profile-of-pragmatic-engineering`：挂 `domains/quanttide-language` 的 `data/profile`，并在 `categories/quanttide-profile` 注册为 `domains/language`（README 目录树同步）
+
 ## [1.4.0] - 2026-12-09
 
 - `domains/quanttide-course` 业务数据全部出仓进 OSS：qtcloud-course lite `v0.1.0-rc.5`（课程清单改取学员站桶 `/catalog.json`，构建产物不再含课程名）、provider `v0.1.4`（seed 改读数据桶 `source/`，仓内 `data/` 删除）；Deploy Lite / Deploy Provider 全绿，`GET /courses` 由空数组恢复为 15 门课
