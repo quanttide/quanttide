@@ -36,7 +36,7 @@ domains/
 ├── quanttide-infra/       # 基础设施
 ├── quanttide-investor/    # 投资者关系
 ├── quanttide-knowl/       # 知识工程
-├── quanttide-read/        # 语用工程（阅读云）
+├── quanttide-read/        # 语用工程
 ├── quanttide-learn/       # 学习管理
 ├── quanttide-legal/       # 法务管理
 ├── quanttide-media/       # 新媒体运营
