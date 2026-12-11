@@ -63,3 +63,37 @@
 - CLI 仍无 CI 闸门：`.github/workflows/` 只有 `deploy.yml` 与 `deploy-provider.yml`，没有 `cargo fmt/test/clippy`。
 - Python 遗留三处未清：`src/cli/main.py`、`src/cli/__init__.py`、`src/cli/app/`。
 - 未动根 `AGENTS.md` 的子模组表、`docs/dev-guide/roadmap.md` 的任务清单（要不要把 maintain 记进 roadmap 由你定）。
+
+---
+
+# 七、发版收尾：cli/v0.1.0-alpha.3
+
+## 版本判断
+发 `cli/v0.1.0-alpha.3`，不起 0.2.0。依据：已推的 tag 只有 `cli/v0.0.1`、`cli/v0.1.0-alpha.1`、`cli/v0.1.0-alpha.2`——**0.1.0 正式版从未发过**，两个 alpha 都是目标版本 0.1.0 的预发布序列。本次新增子命令并入同一条序列；现在另起 0.2.0，将来读 tag 历史会以为中间发过一版正式版又跳了 minor。0.x 阶段没有兼容承诺，命令名、输出结构、退出码定死之后才是 0.1.0 正式版。
+
+## 改了什么
+| 文件 | 改动 |
+|---|---|
+| `src/cli/Cargo.toml` | `version` → `0.1.0-alpha.3`（版本唯一事实源） |
+| `src/cli/src/main.rs` | 删 `VERSION`/`STAGE` 两个硬编码常量，改 `env!("CARGO_PKG_VERSION")`；阶段从版本串里取，正式版不再显示「阶段」行 |
+| `src/cli/CHANGELOG.md` | `[Unreleased]` 折叠为 `## [0.1.0-alpha.3] - 2026-12-11`，补「命令」段；`oss` 那条一并归入本版 |
+| `src/cli/STATUS.md` | 最新版本与版本历史表加 alpha.3 行 |
+| `.github/workflows/release-cli.yml` | 新增：tag 校验（tag 版本 == Cargo.toml、CHANGELOG 必须有对应节）→ fmt/test/clippy → 五平台矩阵构建 → 建 Release（预发布自动标 prerelease）→ 上传资产 |
+| `src/cli/Cargo.lock` | 随版本更新 |
+
+五平台与 `src/cli/README.md` 下载表一一对应：`x86_64-unknown-linux-gnu`、`aarch64-unknown-linux-gnu`（交叉编译，apt 装 `gcc-aarch64-linux-gnu`）、`aarch64-apple-darwin`、`x86_64-apple-darwin`、`x86_64-pc-windows-msvc`。
+
+## 验证（本地实测）
+- `cargo build --release --locked`：17 秒通过
+- `qtcloud-asset version` → `qtcloud-asset-cli v0.1.0-alpha.3` / `阶段: alpha.3`
+- `cargo test`：48 单元 + 28 集成全过；`cargo fmt --check` 通过；`clippy --all-targets --locked -D warnings` 零警告
+- 按 workflow 的原命令在本地模拟打包：`tar.gz` 内为 `qtcloud-asset` 二进制，解包后能跑并自报 alpha.3
+- workflow 的 `check` 段在本地跑等价命令：`tag=0.1.0-alpha.3 cargo=0.1.0-alpha.3`，CHANGELOG 节存在
+
+## 三层推送（已逐层回读）
+qtcloud-asset `ad1ffd0`（tag `cli/v0.1.0-alpha.3` 同点）→ quanttide-asset `49742e5` → 根仓 `5184d09`；远端 SHA 与本地 HEAD 三处一致，指针 root→49742e5、asset→ad1ffd0。
+
+## 未验证（诚实标记）
+`https://api.github.com/repos/quanttide/qtcloud-asset/releases/tags/cli/v0.1.0-alpha.3` 在推送后 3 分钟内持续 404——Release 尚未出现。无法判断是 workflow 仍在跑（五平台构建常需 5-10 分钟）、失败，还是仓内 Actions 未启用：`gh` 的 token 已失效（`gh auth status` 报 token invalid），`actions/runs` 接口匿名不可查，GitHub 网页需要人看。
+要命令行复核，先 `gh auth login -h github.com`，之后可查 `gh run list -R quanttide/qtcloud-asset` 与 `gh release view cli/v0.1.0-alpha.3 -R quanttide/qtcloud-asset`。
+
