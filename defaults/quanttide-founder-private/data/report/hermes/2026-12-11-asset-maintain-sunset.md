@@ -69,3 +69,19 @@ data/context（`quanttide-context-of-founder`）：
 # 六、影响
 
 归位从此是手工动作：没有 dry-run 预览，落点靠「资产契约 + 看一眼目标域现状」。context 的四份规则文档已按这个口径改写，规则源路径也一并纠正了（原先写的 `src/meta/default-contract.toml` 在 `meta` 子命令淘汰后就不存在了）。
+
+---
+
+# 七、发版：cli/v0.2.0
+
+依据 `cli/v0.1.0` 那笔提交写明的规矩「此后破坏性改动跳中间位」——删子命令是破坏性，bump minor 而非补丁位；也没到冻结命令集的 1.0.0。
+
+- `src/cli/Cargo.toml`：`version` 0.1.0 → 0.2.0（唯一事实源，clap 的 `--version` 自动跟随）
+- `src/cli/CHANGELOG.md`：`[Unreleased]` 折叠为 `## [0.2.0] - 2026-12-11`，四条 Removed 归入本版
+- tag `cli/v0.2.0`（lightweight，与既有 cli/* 一致）→ 远端 `123773d`
+- 三层指针：qtfounder `123773d` → quanttide-founder `60f159d` → 根仓 `5770cdf`，逐层回读一致
+- 本机两份安装（`~/.local/bin`、`~/.cargo/bin`）已换成 0.2.0 的 release 构建，`qtfounder --version` 输出 `qtfounder 0.2.0`、`asset --help` 只剩四个只读入口
+
+## 按用户要求未做
+
+不做 CI：`.github/workflows/ci.yml` 一行未动，仍只跑 Provider(Go) 与 Terraform。Rust 侧的 fmt/test/clippy 只有本地手跑；`crates.io` 上也无 `qtfounder-cli`，tag 只作标记，二进制靠手工分发。
