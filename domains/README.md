@@ -42,6 +42,7 @@ domains/
 ├── quanttide-media/       # 新媒体运营
 ├── quanttide-market/      # 营销管理
 ├── quanttide-meta/        # 元工程
+├── quanttide-operation/   # 产品运营
 ├── quanttide-org/         # 组织管理
 ├── quanttide-pay/         # 支付工程
 ├── quanttide-product/     # 产品研发
@@ -128,6 +129,7 @@ domains/
 | 门店管理 | store-management | `store` | 门店的选址、开办、运营与顾客体验。 |
 | 公共关系 | public-relations | `pr` | 媒体关系与危机应对。 |
 | 营销管理 | market-management | `market` | 管理内容、活动、渠道等。 |
+| 产品运营 | product-operation | `operation` | 内容、活动、用户三方面的产品运营体系，运营动作即教学。 |
 
 ## 子模块使用
 

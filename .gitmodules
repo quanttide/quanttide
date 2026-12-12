@@ -234,3 +234,6 @@
 [submodule "assets/quanttide-archive-of-learning-management"]
 	path = assets/quanttide-archive-of-learning-management
 	url = https://github.com/quanttide/quanttide-archive-of-learning-management.git
+[submodule "domains/quanttide-operation"]
+	path = domains/quanttide-operation
+	url = https://github.com/quanttide/quanttide-operation.git
