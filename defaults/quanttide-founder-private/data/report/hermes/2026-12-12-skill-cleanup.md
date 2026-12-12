@@ -47,3 +47,11 @@
 - stock 包内 58 个（`~/.hermes/hermes-agent/skills`）：升级会覆盖，按既有约定只记录不动手；其中 27 个本机工具未装或用不上，另有 3 个（github-auth/issues/repo-management）在 `.bundled_manifest` 里留着旧账（实体已搬本地）
 - 其它 profile 的技能库（quanttide 58、quanttide-founder 58、iguo 17、repairer 17）：不属本 profile
 - 本周新建或刚大改的 4 个（quanttide-cli-release、data/design/gallery-profile-authoring）：零加载是因为刚建，不是低频
+
+---
+
+# 六、归档落点已改为私有仓（本轮追加）
+
+技能归档不再留本地：`~/.hermes/skills/.archive/` 里 11 个（本轮 7 个 + 上轮遗留 4 个：evidence-check、kanban-tasks、thera-cli、webnovel-research）全部移进 `~/repos/quanttide-founder-private/data/archive/hermes/skills/`，按原相对路径落位（`software-development/`、`creative/`、根级），并在该目录 `manifest.json` 追加 11 条 entries 与一轮 rounds，`README.md` 记本轮 37 → 30 的结论。本地 `.archive/` 目录已删除——此后技能归档只落私有仓一处，恢复用 `cp -a` 回 `~/.hermes/skills/<原相对路径>`。
+
+私有仓 `bfe2229` 已推，回读一致。归档流程同步写进 `hermes-agent-skill-authoring/references/audit-and-cleanup.md` 第 4 条（原文写的是移到本地 `.archive/`，不改会让下一轮又往本地建第二个归档区）。
