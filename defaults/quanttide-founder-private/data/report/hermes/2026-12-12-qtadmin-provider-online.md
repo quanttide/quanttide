@@ -65,3 +65,32 @@ Dockerfile 改 `WORKDIR /app` + 预建 `/app/data` 并 chown 给 app 用户，�
 - `STATUS.md`（四个 scope 的状态报告）回填：provider 版本 0.1.1、端点 `/healthz` + `/me`、线上地址、测试 15 项
 - 仓根 `ROADMAP.md` 现状行由「空壳，仅 `GET /health`」改为已上线的实况
 - provider 侧 `CHANGELOG` / `ROADMAP` 版本目标表同步（0.1.1、就绪条件标记已达成）
+
+---
+
+# 七、后续两件（用户同意后已做）
+
+## 1. 冷启动 502 → `provider/v0.1.2`
+
+`buildRouter` 里给 toolkit 客户端注入 15 秒超时的 `http.Client`（原来用包内默认 5 秒）。CHANGELOG 记 0.1.2，`version.go` 同步，已推 tag 并部署：线上镜像 `…/qtadmin-provider:v0.1.2`（`aliyun fc get-function` 实测 `2026-12-12T06:35:15Z`）。冷启动窗口本身无法在暖机状态复现，这条修复的验证只能等下一次真实冷启动。
+
+## 2. 网关映射 → 统一域名可用
+
+共享网关分组 `qtcloud`（`34c138c4bec1405d942a57d9bb5ede37`），照 `qtclass-healthz` 的定义建了两条：
+
+| API | 路径 | ApiId |
+|---|---|---|
+| `qtadmin-healthz` | `GET /qtadmin/healthz` | `76f953dfc4cc47f899ad2b26c9a10318` |
+| `qtadmin-me` | `GET /qtadmin/me` | `26fed12dde4740ff94154f5bb620cfb0` |
+
+均 `RELEASE` 已发布，线上验收：`https://api.quanttide.com/qtadmin/healthz` → 200 `ok`；`/qtadmin/me` 无凭据 → 401 `authorization_required`；带无效 Bearer → 401（说明 `Authorization` 透传到后端了）。
+
+**踩到一个必须记的坑**：`CreateApi` 只传 `--RequestParameters` 与 `--ServiceParameters` 会报 `InvalidServiceParametersMap: Parameters must be fully mapped`，必须同时传 `--ServiceParametersMap`；少这一层 `/me` 的 `Authorization` 不会透传，身份判定永远 401。这条已写进 `manifests/README.md`。
+
+## 3. 顺带修正一处惯例误解
+
+qtclass 的 `manifests/mcp/README.md` 写着「网关路由逐条定义在 `scripts/api-gateway/deploy.sh`，加路由要在该脚本补一行并重跑」。实际查证：**这个文件在 qtclass 里从未存在过**（`find` 无、`git log --all -- scripts/api-gateway/*` 无记录）。网关映射的真实惯例是控制台手工建 + 仓内文档记录（qtclass 的 `manifests/terraform/README.md` 自己写着「不含 API 网关，在控制台配置并记录于本文件」）。qtadmin 按后者办：`manifests/README.md` 记了分组、两条路由、ApiId 与参数坑。
+
+## 4. 收尾提交
+
+qtadmin `e4be761` → quanttide-tech `c003072` → 根仓 `b21c324`，三层已推。
