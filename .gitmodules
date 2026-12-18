@@ -237,3 +237,6 @@
 [submodule "domains/quanttide-operation"]
 	path = domains/quanttide-operation
 	url = https://github.com/quanttide/quanttide-operation.git
+[submodule "adapters/quanttide-gitea"]
+	path = adapters/quanttide-gitea
+	url = https://github.com/quanttide/quanttide-gitea.git

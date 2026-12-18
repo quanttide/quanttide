@@ -10,6 +10,7 @@
 
 ## [Unreleased]
 
+- 新建适配仓库 `quanttide-gitea`（Gitea 适配）与应用仓 `qtcloud-gitea`，`adapters/` 与根 README 目录树、适配仓清单同步
 - 新建产品运营领域仓库 `quanttide-operation`（域英文名 `product-operation`），注册 20 个子模块：`apps/qtcloud-operation`、`packages/quanttide-operation-toolkit`、`examples/quanttide-operation-lab`、`data/` 十一项资产、`docs/` 六项文档；README 领域数 57 改 58，`domains/README.md` 目录树与领域清单补行
 - 创始人语境里的 `operation/` 整片迁出至 `quanttide-context-of-product-operation`（产品运营领域语境仓）：课堂运营框架、运营云两端分工、阶段规划与当天日志；创始人与产品运营的上下文自此分离
 - `AGENTS.md` 补「必查文档清单」第 0 步：查子模块先按 cwd 定位领域仓、读其 `.gitmodules`；四根表里 `categories/` 改述为跨领域聚合层、不承载事实源（此前写作「文档站、教程、手册、规范等」，会让同名范畴先命中聚合容器）
