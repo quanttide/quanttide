@@ -10,6 +10,7 @@
 
 ## [Unreleased]
 
+- 新建领域仓库 `quanttide-family`（家庭管理，域英文名 `family-management`），`domains/README.md` 目录树与领域清单同步
 - health 与 drama 站点下线：删除 CDN 域名 `health.quanttide.com`、`studio.health.quanttide.com`、`drama.quanttide.com` 及 DNS CNAME，删除 OSS 桶 `qthealth-site`、`qthealth-studio`、`qtdrama-site`；仓库 `qthealth`、`qtdrama` 移交 quanttide-archive 归档，platform 与 `domains/quanttide-health`、`domains/quanttide-drama` 摘除子模块挂载，SSL 续期域名清单同步去掉两个 health 域名（`health.cloud.quanttide.com` 属 qtcloud-health，保留）
 - 新建适配仓库 `quanttide-gitea`（Gitea 适配）与应用仓 `qtcloud-gitea`，`adapters/` 与根 README 目录树、适配仓清单同步
 - 新建产品运营领域仓库 `quanttide-operation`（域英文名 `product-operation`），注册 20 个子模块：`apps/qtcloud-operation`、`packages/quanttide-operation-toolkit`、`examples/quanttide-operation-lab`、`data/` 十一项资产、`docs/` 六项文档；README 领域数 57 改 58，`domains/README.md` 目录树与领域清单补行

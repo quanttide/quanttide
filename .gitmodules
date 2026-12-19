@@ -240,3 +240,6 @@
 [submodule "adapters/quanttide-gitea"]
 	path = adapters/quanttide-gitea
 	url = https://github.com/quanttide/quanttide-gitea.git
+[submodule "domains/quanttide-family"]
+	path = domains/quanttide-family
+	url = https://github.com/quanttide/quanttide-family.git

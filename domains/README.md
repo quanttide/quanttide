@@ -28,6 +28,7 @@ domains/
 ├── quanttide-entrep/      # 创业管理
 ├── quanttide-execute/     # 执行管理
 ├── quanttide-finance/     # 财务管理
+├── quanttide-family/      # 家庭管理
 ├── quanttide-game/          # 游戏研发
 ├── quanttide-growth/      # 增长管理
 ├── quanttide-health/      # 健康管理
@@ -105,6 +106,7 @@ domains/
 | 健康管理 | health-management | `health` | 身心健康平衡管理，面向个人、家庭与企业。 |
 | 财务管理 | finance-management | `finance` | 预算、核算、税务管理。 |
 | 法务管理 | legal-management | `legal` | 合同、合规与风险控制。
+| 家庭管理 | family-management | `family` | 家庭成员、资源、事务、照料与发展的系统化管理。
 | 审计管理 | audit-management | `audit` | 审计计划、执行、报告与整改的标准化管理。 |
 | 项目管理 | project-management | `project` | 项目全周期管理。 |
 | 学习管理 | learning-management | `learn` | 学习路径、进度与效果的标准化管理。 |
