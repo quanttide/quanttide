@@ -243,3 +243,6 @@
 [submodule "domains/quanttide-family"]
 	path = domains/quanttide-family
 	url = https://github.com/quanttide/quanttide-family.git
+[submodule "domains/quanttide-plant"]
+	path = domains/quanttide-plant
+	url = https://github.com/quanttide/quanttide-plant.git
