@@ -10,6 +10,7 @@
 
 ## [Unreleased]
 
+- `domains/quanttide-pay` 支付云核心本体六份入规格仓（账户、优惠券、代金券、订单、交易、术语），并以元云（qtcloud-meta）为事实准入层录入：六份本体落在 `ontology/{slug}.yaml`，术语实体录 27 条黄金记录（券类型、券状态、交易类型、适用范围、订单业务范围、结算方式、四条系统级计费规则、金额单位与状态词两条口径）；金额口径定为事实层一律整数分（`_cents`）
 - `domains/quanttide-meta` 量潮元云 **0.1.0 正式版**：应用仓 `qtcloud-meta` 五个端位同批收口（provider、cli、site、lite、studio，客户端 crates.io 同步发版），主仓打 `v0.1.0`；元云自己的三份核心本体（范畴、本体、黄金记录）入库并自举 20 条范畴，provider 按实体 slug 分片、读面公开加两条要身份云的写口，示例客户口径全清；平台仓应用表版本列同步
 - 标准库元仓：`quanttide-index-toolkit` 改组为 `quanttide-core-toolkit`（包名 `quanttide-core`，补齐 Go / TypeScript / Dart / Rust / React 五个语言包）；入口层撤掉（索引不是库，找库入口在元仓包清单），`categories/quanttide-toolkit` 子模块路径、分层模型与 roadmap 同步
 - 新建领域仓库 `quanttide-family`（家庭管理，域英文名 `family-management`），`domains/README.md` 目录树与领域清单同步
