@@ -10,6 +10,7 @@
 
 ## [Unreleased]
 
+- Git/GitHub 三条技能（发布、提交、子模块）迁入 `qtcloud-github` 仓 `assets/skills/`，统一改名为 `qtcloud-github-release`、`qtcloud-github-commit`、`qtcloud-github-submodule`：源侧 `defaults/quanttide-founder`（`devops-release`、`git-commit`、`git-submodule`）与 `defaults/quanttide-tech`（`devops-release`、`devops-commit`、`devops-submodule`）删副本，索引改指新名
 - `adapters/quanttide-github` 挂载应用子模块 `apps/qtcloud-github`（量潮 GitHub 适配的可部署应用）
 - `domains/quanttide-pay` 支付云核心本体按三个中心入规格仓并录入元云（qtcloud-meta）：商品中心（商品）、价格规则（价格规则、优惠券）、交易中心（账户、订单、代金券、交易、渠道）共九份本体 + 横向术语本体，落在 `ontology/{slug}.yaml`；术语实体录 38 条黄金记录（券类型、券状态、交易类型、适用范围、订单业务范围、结算方式、订单状态、支付状态、渠道、四条系统级计费规则与三条口径）、商品录 3 条（上架三件商品的价格）；订单本体按契约补支付面（`payment_status`、`channel`、`channel_txn_id`），金额口径定为事实层一律整数分（`_cents`）
 - `domains/quanttide-meta` 量潮元云 **0.1.0 正式版**：应用仓 `qtcloud-meta` 五个端位同批收口（provider、cli、site、lite、studio，客户端 crates.io 同步发版），主仓打 `v0.1.0`；元云自己的三份核心本体（范畴、本体、黄金记录）入库并自举 20 条范畴，provider 按实体 slug 分片、读面公开加两条要身份云的写口，示例客户口径全清；平台仓应用表版本列同步
