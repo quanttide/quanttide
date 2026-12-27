@@ -10,6 +10,7 @@
 
 ## [Unreleased]
 
+- 新建 Blender 适配仓库 `quanttide-blender` 与实验室仓 `quanttide-blender-lab`：适配仓挂 `examples/quanttide-blender-lab`；`adapters/` 与根 README 目录树、适配仓清单同步
 - `qtcloud-infra` provider 与 cli 到 `0.1.0-alpha.2`，并登记 code／devops／infra 三个云的现网情况（82 条网关路由带参数声明与发布状态、6 条 CDN 域名带证书到期与 CNAME、9 条探测）：漂移归零、告警为零；网关 `ServiceTimeout` 由 60 改 60000（单位是毫秒，原值等于 60ms，数据一多就回 `D504TO`）
 - 删除根 `.quanttide/docs/contract.yaml`（文档工程契约）与 `.quanttide/README.md` 的契约文件表：文档规范不再由根契约承载
 - `qtfounder infra` 命令组下线、`qtcloud-infra` 起命令行端位（`src/cli`，`cli/v0.1.0-alpha.1`）：新 CLI 是纯 HTTP 客户端，调 provider 现有接口（`whoami`／`routes`／`desired`／`observed`／`drift`／`changes`），**不含本地订阅调度**；`quanttide-founder` 的 `.githooks/pre-commit` 随之改回直接 `qtfounder git hook run pre-commit`

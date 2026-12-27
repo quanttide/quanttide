@@ -36,6 +36,7 @@
 ```
 quanttide/
 ├── adapters/                    # 适配轴：领域→应用的转换层
+│   ├── quanttide-blender/       # Blender 适配
 │   ├── quanttide-feishu/        # 飞书适配
 │   ├── quanttide-gitea/         # Gitea 适配
 │   ├── quanttide-github/        # GitHub 适配

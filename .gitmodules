@@ -246,3 +246,6 @@
 [submodule "domains/quanttide-plant"]
 	path = domains/quanttide-plant
 	url = https://github.com/quanttide/quanttide-plant.git
+[submodule "adapters/quanttide-blender"]
+	path = adapters/quanttide-blender
+	url = https://github.com/quanttide/quanttide-blender.git
